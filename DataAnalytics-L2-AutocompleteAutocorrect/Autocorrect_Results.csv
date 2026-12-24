@@ -1,0 +1,21 @@
+Misspelled Word,Suggested Correction,Expected Word,Correct
+teh,ten,the,False
+recieve,relieve,receive,False
+freind,ffreind,friend,False
+beutiful,beautiful,beautiful,True
+goverment,government,government,True
+langauge,language,language,True
+computr,computer,computer,True
+hous,house,house,True
+peple,people,people,True
+writting,writing,writing,True
+becuase,because,because,True
+thier,thief,their,False
+adress,address,address,True
+definately,definitely,definitely,True
+enviroment,environment,environment,True
+studnt,student,student,True
+knowladge,knowledge,knowledge,True
+importent,important,important,True
+somthing,something,something,True
+wether,whether,whether,True
